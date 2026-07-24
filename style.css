@@ -1,0 +1,229 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+  background-color: rgb(94, 8, 94);
+  color: white;
+
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 12px;
+
+  font-size: 22px;
+
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+nav ul {
+  list-style: none;
+}
+
+/* =========================
+   MAIN GAME AREA
+========================= */
+
+.gamecontainer {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 50px;
+}
+
+/* =========================
+   TIC TAC TOE BOARD
+========================= */
+
+.container {
+  display: grid;
+
+  grid-template-columns: repeat(3, 10vw);
+  grid-template-rows: repeat(3, 10vw);
+
+  position: relative;
+
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+/* =========================
+   EACH BOX
+========================= */
+
+.box {
+  border: 2px solid black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 8vw;
+
+  cursor: pointer;
+}
+
+/* =========================
+   BOX HOVER
+========================= */
+
+.box:hover {
+  background-color: rgb(227, 189, 227);
+}
+
+/* =========================
+   REMOVE OUTSIDE BORDERS
+========================= */
+
+.bt-0 {
+  border-top: 0;
+}
+
+.bb-0 {
+  border-bottom: 0;
+}
+
+.bl-0 {
+  border-left: 0;
+}
+
+.br-0 {
+  border-right: 0;
+}
+
+/* =========================
+   WINNING LINE
+========================= */
+
+.line {
+  background-color: rgb(94, 8, 94);
+
+  height: 3px;
+  width: 0;
+
+  position: absolute;
+
+  transition: width 1s ease-in-out;
+}
+
+/* =========================
+   GAME INFORMATION
+========================= */
+
+.gameInfo {
+  padding: 0 34px;
+
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.gameInfo h1 {
+  font-size: 2.5rem;
+
+  margin-bottom: 20px;
+}
+
+/* =========================
+   TURN INFORMATION
+========================= */
+
+.info {
+  font-size: 22px;
+}
+
+/* =========================
+   RESET BUTTON
+========================= */
+
+#reset {
+  margin: 0 20px;
+
+  padding: 5px 15px;
+
+  cursor: pointer;
+
+  border-radius: 6px;
+
+  border: none;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  background-color: rgb(198, 233, 233);
+}
+
+#reset:hover {
+  background-color: rgb(166, 218, 218);
+}
+
+/* =========================
+   WINNER GIF
+========================= */
+
+.imgbox {
+  margin-top: 20px;
+}
+
+.imgbox img {
+  width: 0;
+
+  transition: width 1s ease-in-out;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 800px) {
+  .gamecontainer {
+    flex-wrap: wrap;
+
+    margin-top: 30px;
+  }
+
+  .gameInfo {
+    margin-top: 34px;
+
+    text-align: center;
+  }
+
+  .gameInfo h1 {
+    font-size: 1.8rem;
+  }
+
+  .container {
+    grid-template-columns: repeat(3, 20vw);
+    grid-template-rows: repeat(3, 20vw);
+  }
+
+  .box {
+    font-size: 14vw;
+  }
+
+  .info {
+    font-size: 18px;
+  }
+
+  #reset {
+    margin: 10px;
+
+    padding: 6px 15px;
+  }
+}

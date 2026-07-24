@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tic Tac Toe</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+      <ul>
+        <li>myTicTacToe.com</li>
+      </ul>
+    </nav>
+
+    <!-- ================= GAME CONTAINER ================= -->
+
+    <div class="gamecontainer">
+      <!-- ================= TIC TAC TOE BOARD ================= -->
+
+      <div class="container">
+        <!-- Winning Line -->
+        <div class="line"></div>
+
+        <!-- First Row -->
+
+        <div class="box bt-0 bl-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <div class="box bt-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <div class="box bt-0 br-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <!-- Second Row -->
+
+        <div class="box bl-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <div class="box">
+          <span class="boxtext"></span>
+        </div>
+
+        <div class="box br-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <!-- Third Row -->
+
+        <div class="box bb-0 bl-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <div class="box bb-0">
+          <span class="boxtext"></span>
+        </div>
+
+        <div class="box bb-0 br-0">
+          <span class="boxtext"></span>
+        </div>
+      </div>
+
+      <!-- ================= GAME INFORMATION ================= -->
+
+      <div class="gameInfo">
+        <h1>Welcome to Tic Tac Toe</h1>
+
+        <div class="game-status">
+          <span class="info"> Turn For X </span>
+
+          <button id="reset">Reset</button>
+        </div>
+
+        <!-- Winner Animation -->
+
+        <div class="imgbox">
+          <img src="excited.gif" alt="Winner Celebration" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
